@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
-<meta name="description" content="Lumo, una red social inventada con fotos dibujadas: web de demostración para ISFlow.">
+<meta name="description" content="Lumo, una red social inventada con fotos de dominio público: web de demostración para ISFlow.">
 <meta name="robots" content="noindex">
 <title>Bici Urbana · Lumo</title>
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
@@ -43,6 +43,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .story .ring{padding:3px;border-radius:50%;background:conic-gradient(from 210deg,#14b8a6,#6366f1,#22d3ee,#14b8a6)}
 .story .ring.seen{background:var(--line)}
 .story .ring .av{border:3px solid var(--bg)}
+.story .ring img{display:block;width:58px;height:58px;border-radius:50%;border:3px solid var(--bg);object-fit:cover;background:var(--soft)}
 .story .mine{position:relative}
 .story .mine b{position:absolute;right:0;bottom:0;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;border:2px solid var(--bg)}
 .story span.n{max-width:68px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -127,6 +128,15 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .tabbar .badge{position:relative}
 .tabbar .badge::after{content:"";position:absolute;top:0;right:-2px;width:8px;height:8px;border-radius:50%;background:#e11d48;border:2px solid var(--bg)}
 .demo{margin:22px 14px 18px;text-align:center;color:var(--muted);font-size:12px}
+.credits{list-style:none;margin:0;padding:0 14px}
+.credits li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.4}
+.credits li:first-child{border-top:0}
+.credits img{width:56px;height:56px;border-radius:8px;object-fit:cover;flex:none;background:var(--soft)}
+.credits div{min-width:0}
+.credits b,.credits span{display:block;overflow-wrap:anywhere}
+.credits a{color:var(--accent)}
+.intro{margin:14px;font-size:14px}
+.demo a{color:inherit;text-decoration:underline}
 </style>
 </head>
 <body class="writing">
@@ -138,7 +148,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <div class="bub me">¡Allí estaré!</div>
 </section>
 <div class="composer"><span class="field"><input type="text" placeholder="Escribe un mensaje…" aria-label="Mensaje"><button type="button" class="send" disabled>Enviar</button></span></div>
-<footer class="demo">Web de demostración para ISFlow · contenido inventado</footer>
+<footer class="demo">Web de demostración para ISFlow · contenido inventado · fotos de dominio público (<a href="/creditos/">créditos</a>)</footer>
 </main>
 
 </body>
